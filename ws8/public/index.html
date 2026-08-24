@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>NPRU Cafe</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <h1>NPRU Cafe</h1>
+    <div>
+        <button class="filter-btn" id="all">All Menu</button>
+        <button class="filter-btn" id="drink">Drink</button>
+        <button class="filter-btn" id="bekery">Bekery</button>
+    </div>
+    <script>
+        const filterbutton = document.querySelectorAll('.filter-btn');
+        filterbutton.forEach(button => {
+            button.addEventListener('click', () => {
+                const filter = button.id;
+                const menuItems = document.querySelectorAll('.menu-item');
+                menuItems.forEach(item => {
+                    loadmenu(filter);
+                })
+            })
+        })
+    </script>
+    <p>ยินดีต้อนรับสู่ NPRU Cafe</p>
+    <div id="menu-container"></div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
